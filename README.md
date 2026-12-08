@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I’m Joel De Alba
 
-<!--
-**GLIKCH/GLIKCH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineering graduate and cybersecurity master’s student at Southern New Hampshire University. I’m interested in software engineering, IT, and defensive security roles. I build practical tools and document what I learn along the way.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Team Valhalla](https://github.com/GLIKCH/team-valhallen)** — My Woz U graduation team project. The repository includes a React client, an Express/MySQL backend, and the team’s design artifacts.
+- **[GLIKCH NEXUZ](https://github.com/GLIKCH/GKNEXUS)** — An early-stage workspace for experimenting with local language models through LM Studio.
+- **[Python and MongoDB](https://github.com/GLIKCH/Python-Mongo-App)** — SNHU coursework using Python and PyMongo to build a reusable data access layer for an animal shelter dataset.
+
+## What I’m working on
+
+The **GLIKCH.TECH** rebuild is my next full-stack project. The first milestone is a service-request form built with React, Flask, and PostgreSQL. My research interests include defensive security, human-centered robotics, and post-quantum cryptography.
+
+**How I work:** build something useful, test it, and teach what I learn.
