@@ -10,11 +10,11 @@ A selection of academic projects organized by institution. Each case study expla
 
 ## Woz U
 
-### 01 · Team Valhalla
+### 01 · Main Quest | Team Valhalla
 
 **Graduation capstone · Team project**
 
-A full-stack game project built with React, Express, Sequelize, and MySQL. The main-quest flowchart and data model show how the team translated a game concept into an application.
+An apartment maintenance ticketing system designed to route residents’ requests directly to the service crew, without waiting for the landlord to relay them. The repository preserves the team’s flowchart, data design, and part of the React and Express/MySQL implementation.
 
 [Read the capstone case study →](https://github.com/GLIKCH/team-valhallen)
 
