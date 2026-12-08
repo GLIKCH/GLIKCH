@@ -10,11 +10,11 @@ I build practical tools and document the decisions behind them. My work spans fu
 
 ## Featured academic work
 
-### 01 · Team Valhalla
+### 01 · Main Quest | Team Valhalla
 
 **Woz U · Graduation capstone · Team project**
 
-Start with the [Team Valhalla case study](https://github.com/GLIKCH/team-valhallen). It pairs our React and Express/MySQL implementation with the team’s database design and main-quest flowchart.
+[Main Quest](https://github.com/GLIKCH/team-valhallen) was designed to send residents’ apartment maintenance requests directly to the service crew. The case study includes the team’s workflow diagram, data design, and preserved React and Express/MySQL code.
 
 ### 02–05 · Southern New Hampshire University
 
