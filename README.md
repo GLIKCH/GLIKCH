@@ -1,15 +1,28 @@
-# Hi, I’m Joel De Alba
+# Joel De Alba
 
-I’m a software engineering graduate and cybersecurity master’s student at Southern New Hampshire University. I’m interested in software engineering, IT, and defensive security roles. I build practical tools and document what I learn along the way.
+**Software engineering graduate · Cybersecurity M.S. student at SNHU**
 
-## Selected projects
+[Academic portfolio](./academic-portfolio.md) · [Independent work](#independent-work)
 
-- **[Team Valhalla](https://github.com/GLIKCH/team-valhallen)** — My Woz U graduation team project. The repository includes a React client, an Express/MySQL backend, and the team’s design artifacts.
-- **[GLIKCH NEXUZ](https://github.com/GLIKCH/GKNEXUS)** — An early-stage workspace for experimenting with local language models through LM Studio.
-- **[Python and MongoDB](https://github.com/GLIKCH/Python-Mongo-App)** — SNHU coursework using Python and PyMongo to build a reusable data access layer for an animal shelter dataset.
+I build practical tools and document the decisions behind them. My work spans full-stack development, databases, embedded systems, and defensive security.
 
-## What I’m working on
+---
 
-The **GLIKCH.TECH** rebuild is my next full-stack project. The first milestone is a service-request form built with React, Flask, and PostgreSQL. My research interests include defensive security, human-centered robotics, and post-quantum cryptography.
+## Featured academic work
 
-**How I work:** build something useful, test it, and teach what I learn.
+### 01 · Team Valhalla
+
+**Woz U · Graduation capstone · Team project**
+
+Start with the [Team Valhalla case study](https://github.com/GLIKCH/team-valhallen). It pairs our React and Express/MySQL implementation with the team’s database design and main-quest flowchart.
+
+### 02–05 · Southern New Hampshire University
+
+The [academic portfolio](./academic-portfolio.md#southern-new-hampshire-university) collects four SNHU case studies: a Python/MongoDB data layer, a simulated software security assessment, embedded temperature-control firmware, and reinforcement learning experiments.
+
+## Independent work
+
+- **[GLIKCH NEXUZ](https://github.com/GLIKCH/GKNEXUS):** An early-stage workspace for experimenting with local language models through LM Studio.
+- **GLIKCH.TECH:** A planned full-stack rebuild. The first milestone is a service request that a React form sends to Flask and saves in PostgreSQL.
+
+I’m interested in software engineering, IT, and defensive security roles. Outside coursework, I’m exploring human-centered robotics and post-quantum cryptography.
