@@ -14,7 +14,7 @@ A selection of academic projects organized by institution. Each case study expla
 
 **Graduation capstone · Team project**
 
-An apartment maintenance ticketing system designed to route residents’ requests directly to the service crew, without waiting for the landlord to relay them. The repository preserves the team’s flowchart, data design, and part of the React and Express/MySQL implementation.
+An apartment maintenance ticketing system designed to route residents’ requests directly to the service crew, without waiting for the landlord to relay them. I contributed to the React front end, including sign-in and sign-up styling, navigation, and interface refinements. The case study links to the team’s original artwork, design documents, and [archived development code](https://github.com/Woz-U-Group-Projects/team-valhallen/tree/548bb9811c395fa18bfdee4c045f744f4f100a73).
 
 [Read the capstone case study →](https://github.com/GLIKCH/team-valhallen)
 
